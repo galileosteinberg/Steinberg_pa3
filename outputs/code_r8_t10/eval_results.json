@@ -1,0 +1,10 @@
+{
+    "epoch": 3.0,
+    "eval_entropy": 0.5932228899981877,
+    "eval_loss": 0.5703949332237244,
+    "eval_mean_token_accuracy": 0.8460187774142558,
+    "eval_num_tokens": 18827442.0,
+    "eval_runtime": 145.5344,
+    "eval_samples_per_second": 34.102,
+    "eval_steps_per_second": 8.527
+}
